@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+  <meta charset="UTF-8">      
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tu Carrito | Nixarion</title>
+  <meta name="description" content="Revisa los productos en tu carrito de Nixarion. Compra moda futurista y exclusiva.">
+  <meta name="keywords" content="carrito, compras, moda, ropa, Nixarion">
+  <meta name="author" content="Nixarion Colombia">
+
+  <link rel="icon" href="Nixarion_libre_blanco_16x16.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="TuCarrito.css">
+
+  <!-- Script carrito -->
+  <script src="TuCarrito.js" defer></script>      
+</head>
+
+<body>
+  <!-- HEADER -->
+  <header>
+    <h1>
+      <a href="Inicio.html" class="titulo-link">Nixarion Ropa Exclusiva - Tu Carrito</a>
+    </h1>
+    <nav>
+      <ul class="menu">
+        <li><a href="Inicio.html">Inicio</a></li>
+        <li><a href="Coleccion.html">Colección</a></li>
+        <li><a href="SobreNosotros.html">Sobre Nosotros</a></li>
+        <li><a href="Ayuda.html">Ayuda</a></li>
+        <li class="carrito">
+          <a href="TuCarrito.html" class="activo">
+            <img class="carrito-logo" src="Carrito_negro.png" alt="Ver tu carrito de compras" width="40" height="40">
+            <span id="contador-carrito">0</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+  
+  <!-- MAIN -->
+  <main>
+    <section id="carrito">
+      <h2>🛒 Tus productos</h2>
+      <div id="lista-carrito">
+        <p>Tu carrito está vacío 🛒</p>
+      </div>
+
+      <div class="carrito-total">
+        <h3>Total: <span id="total-precio">$0 COP</span></h3>
+        <button id="vaciar-carrito">Vaciar carrito</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- CHATBOT -->
+  <div id="chat-widget">
+    <div id="chat-toggle">
+      <img src="nix_bot_gif.gif" alt="NixBot asistente virtual" width="80" height="auto">
+    </div>    
+    
+    <div id="chat-box">
+      <div id="chat-messages">
+        <p><strong>NixBot:</strong> ¡Bienvenid@! Soy tu asistente de moda virtual. Espero que estés muy bien 😉</p>
+      </div>
+      <div id="chat-input">
+        <input type="text" id="user-input" placeholder="Escribe tu pregunta..." />
+        <button id="send-btn">Enviar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="fin">
+    <p>&copy; 2025 Nixarion Colombia.</p>
+    <a target="_blank" href="https://www.instagram.com/nixarion_?utm_source=ig_web_button_share_sheet&igsh=cjRyNHVycGQyNHl6">
+      <img class="footer-logo" src="Instagram_libre.png" alt="Instagram" width="30" height="30">
+    </a> 
+  </footer>
+
+  <script src="nixbot.js" defer></script>
+</body>
+</html>

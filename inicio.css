@@ -1,0 +1,266 @@
+/*Novedades*/
+.producto-destacado {
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    width: 80%; 
+    max-width: 1200px;
+    margin: 0 auto; 
+    padding: 40px 0;
+}
+
+.novedades-izquierda {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    text-align: center;
+    flex-basis: 40%; 
+}
+
+.novedades-derecha {
+    flex-basis: 30%; 
+    display: flex;
+    justify-content: flex-end; 
+}
+
+.novedades h2 {
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+.btn {
+    background-color: black;
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    font-size: 1.1em;
+    border: 2px solid white; 
+    transition: background-color 0.3s;
+    text-transform: uppercase; 
+}
+
+.btn:hover {
+    background-color: #333;
+}
+
+.novedades-img {
+    margin-bottom: 10px;
+}
+
+/*img novedades*/
+.novedades-izquierda { 
+    position: relative; 
+    display: inline-block;
+    padding: 10px; 
+    background-color: transparent;
+    border-radius: 8px; 
+    overflow: hidden; 
+}
+
+.novedades-izquierda::before {
+    content: '';
+    position: absolute;
+    top: -5px; 
+    left: -5px;
+    right: -5px;
+    bottom: -5px;
+    z-index: -1; 
+    border-radius: 12px; 
+    background: linear-gradient(45deg, #0026fb, #00ffd0, #0022ff, #00ffe1); 
+    background-size: 400% 400%; 
+    animation: gradientShift 5s ease infinite; 
+}
+
+@keyframes gradientShift {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+.novedades-img {
+    display: block; 
+    max-width: 100%; 
+    height: auto;
+    border-radius: 5px; 
+}
+/*Testimonios*/
+
+#testimonios h2 {
+    text-align: center;
+    font-family: Helvetica, Arial, sans-serif; 
+    font-size: 2.5em; 
+    font-weight: bold; 
+    margin-bottom: 60px; 
+    color: #000000; 
+}
+
+#testimonios {
+    padding: 50px 0;
+}
+
+.testimonios-grid {
+    display: flex;
+    justify-content: space-around; 
+    flex-wrap: wrap; 
+    width: 100%;
+}
+
+img {
+    display: block;
+    max-width: 60%;
+}
+
+.stack {
+    width: 300px; 
+    max-width: 400px;
+    transition: 0.25s ease;
+    margin: 20px 10px; 
+}
+
+.stack:hover {
+    transform: rotate(5deg);
+}
+
+.stack:hover .card:before {
+    transform: translatey(-2%) rotate(-4deg);
+}
+
+.stack:hover .card:after {
+    transform: translatey(2%) rotate(4deg);
+}
+
+.card {
+    aspect-ratio: 3 / 2;
+    border: 4px solid;
+    background-color: #fff;
+    position: relative;
+    transition: 0.15s ease;
+    cursor: pointer;
+    padding: 5% 5% 15% 5%;
+    text-align: center;     
+}
+
+.card:before,
+.card:after {
+    content: "";
+    display: block;
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    border: 4px solid;
+    background-color: #fff;
+    transform-origin: center center;
+    z-index: -1;
+    transition: 0.15s ease;
+    top: 0;
+    left: 0;
+}
+
+.card:before {
+    transform: translatey(-2%) rotate(-6deg);
+}
+
+.card:after {
+    transform: translatey(2%) rotate(6deg);
+}
+
+.image {
+    width: 100%;
+    border: 4px solid;
+    background-color: #eee;
+    aspect-ratio: 1 / 1;
+    position: relative;
+}
+
+.browser-warning {
+    margin-bottom: 4rem;
+}
+
+@supports (aspect-ratio: 1 / 1) {
+    .browser-warning {
+        display: none;
+    }
+}
+
+/* Boton*/
+.btn-ingreso {
+  display: block;
+  margin: 10px auto;
+  padding: 7px 15px;
+  background-color: #1a1a1a; 
+  color: #fff;
+  border: none;
+  border-radius: 2px; 
+  cursor: pointer;
+  font-size: 1.1rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  box-shadow: 0px 4px 10px rgba(47, 85, 255, 0.4); 
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-ingreso:hover {
+  background-color: #333; 
+  transform: scale(1.03); 
+}
+
+/**/
+
+
+    .comentarios {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 20px;
+      text-align: center;
+      border-top: 2px solid #000;
+    }
+
+    .comentarios h2 {
+      font-size: 1.5rem;
+      margin-bottom: 20px;
+      font-family: 'Arial', sans-serif;
+      color: #111;
+    }
+
+    .form-comentario {
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap; /* Se adapta en pantallas pequeñas */
+    }
+
+    .form-comentario input,
+    .form-comentario textarea {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 14px;
+      font-family: Arial, sans-serif;
+      width: 200px;
+    }
+
+    .form-comentario textarea {
+      resize: none;
+      width: 300px;
+    }
+
+    .form-comentario .btn {
+      background-color: #111;
+      color: #fff;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .form-comentario .btn:hover {
+      background-color: #444;
+    }
